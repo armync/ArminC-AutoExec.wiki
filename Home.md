@@ -2,10 +2,10 @@
 
 ---
 
-* [What is ArminC AutoExec?](#whatisarmincautoexec)
-* [What is ArminC AutoExec for?](#whatisarmincautoexecfor?)
-* [What problem does ArminC AutoExec solve?](#whatproblemdoesarmincautoexecsolve?)
-* [What design principles underlie ArminC AutoExec?](#whatdesignprinciplesunderliearmincautoexec?)
+* [What is ArminC AutoExec?](#what-is-arminc-autoexec)
+* [What is ArminC AutoExec for?](#what-is-arminc-autoexec-for)
+* [What problem does ArminC AutoExec solve?](#what-problem-does-arminc-autoexec-solve)
+* [What design principles underlie ArminC AutoExec?](#what-design-principles-underlie-arminc-autoexec)
 
 ## What is ArminC AutoExec?
 
