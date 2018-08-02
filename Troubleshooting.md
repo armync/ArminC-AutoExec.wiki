@@ -6,7 +6,7 @@ You can always search on the entire community ([Google](https://google.com/), [Y
 
 ## Glitchy graphics, random crashes, display problems
 
-Try to update the graphic driver to the latest version. If it is already the latest or the GPU is obsolete and the drivers aren't updated anymore, uninstall all the graphics drivers and install an older version (if the problem persists, try with a version older than 1-2 years).
+Try to update the graphics driver to the latest version. If it is already the latest or the GPU is obsolete and the drivers aren't updated anymore, uninstall all the graphics drivers and install an older version (if the problem persists, try with a version older than 1-2 years).
 ## Game crashes
 
 In some cases, this is due to `mat_queue_mode "2"` which force enable the use of all cores. 
@@ -42,4 +42,4 @@ Luckily, ArminC AutoExec comes with a special script which can fix on the run ra
 
 ## Something is wrong
 
-Try to remove the [Launch Options](https://github.com/ArmynC/ArminC-AutoExec/wiki/Troubleshooting). Valve (employees) doesn't recommend them.
+Try to remove the [Launch Options](https://github.com/ArmynC/ArminC-AutoExec/wiki/Launch-Options). Valve (employees) doesn't recommend them.
