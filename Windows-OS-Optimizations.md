@@ -38,6 +38,6 @@ Get [W10Privacy tool](httpswww.winprivacy.deenglish-home) to reduce disk load an
 
 ## CPU Process Manager
 
-Get [Bitsum Process Lasso](httpsbitsum.comfilesprocesslassosetup64.exe) (pay-to-use or [patch](httpswww.upload.eedownload81742091411b8f0f44b13e9a9f4BOP.v1.4.zip) it), to have an advanced process priority optimization and system automation utility with process priority optimization, CPU core affinity optimization, power plan automation, automated rules. 
+Get [Bitsum Process Lasso](https://bitsum.com/files/processlassosetup64.exe) (pay-to-use or [patch](https://upload.eedownload81742091411b8f0f44b13e9a9f4BOP.v1.4.zip) it), to have an advanced process priority optimization and system automation utility with process priority optimization, CPU core affinity optimization, power plan automation, automated rules. 
 
 Modern CPUs are not actually getting very much faster, they are growing parallel (adding cores). This is because we hit the limits of physics. Now, since a thread can only execute on one core (it can be swapped around, but it can only execute on a single core at a time and can’t be broken up, and most software still has a single-threaded or multi-threaded CPU bound occurrences, it is more important than ever to have a process manager algorithm, and its automation on top of that for custom CPU affinities. So, with more cores, increases the need for a process manager.
