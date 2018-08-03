@@ -2,11 +2,6 @@
 
 ---
 
-* [What is ArminC AutoExec?](#what-is-arminc-autoexec)
-* [What is ArminC AutoExec for?](#what-is-arminc-autoexec-for)
-* [What problem does ArminC AutoExec solve?](#what-problem-does-arminc-autoexec-solve)
-* [What design principles underlie ArminC AutoExec?](#what-design-principles-underlie-arminc-autoexec)
-
 ## What is ArminC AutoExec?
 
 This config is focused on optimal experience through gameplay. It works with every computer that can run the default game but, at the same time it will improve the frame rate and improve the in-game advantages.
