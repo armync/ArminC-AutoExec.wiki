@@ -31,9 +31,9 @@ In most cases, this is due `snd_hwcompat "0"` or its sub-modules, which enable A
 
 1. Enter `arminc` folder and open `audio.cfg` with a text editor.
 2. Search for: (try to modify 1 by 1 and not all at a time, this can be due to a sub-module and not the entire 3D Audio; modify by the list order)
-   1. `snd_mixahead "0.025"` and modify to `snd_mixahead "0.05"`. - (This is a sub-module.)
-   2. `snd_mix_async "1"` and modify to `snd_mix_async "0"` - (This is a sub-module.)
-   3. `snd_hwcompat "0"` and modify to `snd_hwcompat "1"` - (This is the entire system.)
+   1. `snd_mixahead "0.025"` and modify to `snd_mixahead "0.05"` (sub-module).
+   2. `snd_mix_async "1"` and modify to `snd_mix_async "0"` (sub-module).
+   3. `snd_hwcompat "0"` and modify to `snd_hwcompat "1"` (entire system).
 3. Launch the game, enter in console: `exec autoexec.cfg` and restart the game.
 
 ## In-game HUD, Audio or Models are glitching
