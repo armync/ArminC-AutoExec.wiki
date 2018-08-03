@@ -1,4 +1,4 @@
-Do you want to improve the performance at the OS level Here you will find the instructions to improve it. If there is a good trick to improve that isn't here, please report by [contacting me](httpsgithub.comArmynCArminC-AutoExec#support).
+Do you want to improve the performance at the OS level? Here you will find the instructions to improve it. If there is a good trick to improve that isn't here, please report by [contacting me](https://github.com/ArmynC/ArminC-AutoExec#support).
 
 ## Disable Xbox Game DVR
 
@@ -34,10 +34,10 @@ Open Power Options and select the High-Performance power plan or the Ultimate Pe
 
 ## Disable Unnecessary Services
 
-Get [W10Privacy tool](httpswww.winprivacy.deenglish-home) to reduce disk load and other workloads (like Telemetry). In the same time, this will enhance your privacy.
+Get [W10Privacy tool](https://winprivacy.de/deutsch-start/download/) to reduce disk load and other workloads (like Telemetry). In the same time, this will enhance your privacy.
 
 ## CPU Process Manager
 
-Get [Bitsum Process Lasso](https://bitsum.com/files/processlassosetup64.exe) (pay-to-use or [patch](https://upload.eedownload81742091411b8f0f44b13e9a9f4BOP.v1.4.zip) it), to have an advanced process priority optimization and system automation utility with process priority optimization, CPU core affinity optimization, power plan automation, automated rules. 
+Get [Bitsum Process Lasso](https://bitsum.com/files/processlassosetup64.exe) (pay-to-use or [patch](https://www.upload.ee/files/8174209/BOP.v1.4.zip.html) it), to have an advanced process priority optimization and system automation utility with process priority optimization, CPU core affinity optimization, power plan automation, automated rules. 
 
 Modern CPUs are not actually getting very much faster, they are growing parallel (adding cores). This is because we hit the limits of physics. Now, since a thread can only execute on one core (it can be swapped around, but it can only execute on a single core at a time and can’t be broken up, and most software still has a single-threaded or multi-threaded CPU bound occurrences, it is more important than ever to have a process manager algorithm, and its automation on top of that for custom CPU affinities. So, with more cores, increases the need for a process manager.
