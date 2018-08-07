@@ -41,6 +41,6 @@ In most cases, this is due `snd_hwcompat "0"` or its sub-modules, which enable A
 
 Luckily, ArminC AutoExec comes with a special script which can fix on the run random glitch/bug. In order to fix them, when you are in a game, press the key `P` or enter in console `fixer_start'`.
 
-## FPS Booster
+## Misconcepted Launch Options
 
 Try to remove the [Launch Options](https://github.com/ArmynC/ArminC-AutoExec/wiki/Launch-Options). Valve (employees) doesn't recommend them.
