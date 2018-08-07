@@ -32,6 +32,6 @@ These launch options in most cases aren't useful. Try to avoid them unless there
 * **-threads**: It is better to let the engine decide how many threads it spawns.
 * **-nod3d9ex**:  [DirectX 9Ex](https://docs.microsoft.com/ro-ro/windows/desktop/direct3darticles/direct3d-9ex-improvements) is an optimized version of DirectX 9 that lets the Desktop Window Manager in Windows handle the rendering of windowed processes. It is forced enabled, this parameter is obsolete.
 * **-high**: A high-priority thread should execute for a brief time, and only when it has time-critical work to perform.
-* **-mat_queue_mode**: This is already included in the config. Shouldn't be used as parameter.
+* **-mat_queue_mode**: The video settings are better executed in the config compared to the launch options. Also, this is already included in ArminC AutoExec.
 * **-refresh** or **-hz**: It forces a specific refresh rate, but, the game already run at the default monitor's refresh rate. Use it only when is explicitly needed.
-* **+exec**: It execute specific config file immediately after the engine is loaded, the game already execute it at the startup. Use it only when is explicitly needed.
+* **+exec**: It executes specific config file immediately after the engine is loaded, but, the game already execute it at the startup. Use it only when is explicitly needed.
