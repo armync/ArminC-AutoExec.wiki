@@ -14,16 +14,16 @@ Users experiencing low FPS or FPS loss after upgrading to Windows 10 may resolve
 
 ## Disable Xbox Game Mode
 
-The Game Mode feature can optimize your Windows 10 PC for an improvement in-game performance and the best possible experience. When Game Mode is turned on, Windows prioritizes your PC's resources so you get the best possible game performance. However, doesn't always improve gaming and app performance, even worse, it can make the performance worse.
+The Game Mode feature can optimize your Windows 10 PC for an improvement in-game performance and the best possible experience. When Game Mode is turned on, Windows prioritizes your PC's resources so you get the best possible game performance. However, doesn't always improve gaming and app performance, even worse, it can lower the performance.
 
 1. Open Registry Editor (Run > regedit).
-4. Go to `HKEY_CURRENT_USERSoftwareMicrosoftGameBar`
-5. AllowAutoGameMode and AutoGameModeEnabled DWORDs
-6. Create DWORDs 32bit called `AllowAutoGameMode` & `AutoGameModeEnabled` and set them to `0`.
-7. Restart your computer.
+2. Go to `HKEY_CURRENT_USERSoftwareMicrosoftGameBar`
+3. Create DWORDs 32bit called `AllowAutoGameMode` & `AutoGameModeEnabled` and set them to `0`.
+4. Restart your computer.
 
 ## Disable Fullscreen Optimizations
-default. Fullscreen optimizations may lead to better gaming and app performance when they are running in Fullscreen mode. However, fullscreen optimizations don't always improve gaming and app performance, even worse, it can make the performance worse.
+
+Fullscreen optimizations may lead to better gaming and app performance when they are running in Fullscreen mode. However, Fullscreen optimizations don't always improve gaming and app performance, even worse, it can lower the performance.
 
 1. Right click on `csgo.exe` file or shortcut and click on Properties.
 2. Click on the Compatibility tab, uncheck `Disable Fullscreen optimizations` and click on OK.
