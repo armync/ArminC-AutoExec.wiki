@@ -39,4 +39,4 @@ ArminC AutoExec works by:
 * Using well-known sources and deep analysis, no misleading.
 * Optimized for easy editing by user preferences.
 * Optimized template, well categorized.
-* Protected against the game's automatic change, the configs are separate.
+* Protected against the game's automatic change, the configs are separated.
