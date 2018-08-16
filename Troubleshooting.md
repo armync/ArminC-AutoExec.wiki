@@ -53,7 +53,7 @@ This can be due to a lot of commands. Try to change them step by step, it's not 
 2. Search for: (Try to modify one by one and not all at a time, can only be the fault of a single command.)
    1. `cl_interp_ratio` and modify the value.
    * If the value is `1`, change to value `2`. Otherwise, if the value is `2` change to value `1`.
-   2. `rate "786432"` and modify to `snd_mixahead "196608"` (or see the list to select based on the bandwidth).
+   2. `rate "786432"` and modify to `rate "196608"` (or see the list to select based on the bandwidth).
    3. `net_maxroutable "1200"` and modify to `net_maxroutable "1100"` (or even lower).
    4. `mm_dedicated_search_maxping "50"` and modify to `mm_dedicated_search_maxping "25"` (to find a better server).
    5. `sdr ClientForceRelayCluster ""` and add a good relay cluster value.
