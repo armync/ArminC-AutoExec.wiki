@@ -56,7 +56,9 @@ This can be due to a lot of commands. Try to change them step by step, it's not 
    2. `rate "786432"` and modify to `rate "196608"` (or see the list to select based on the bandwidth).
    3. `net_maxroutable "1200"` and modify to `net_maxroutable "1100"` (or even lower).
    4. `mm_dedicated_search_maxping "50"` and modify to `mm_dedicated_search_maxping "25"` (to find a better server).
-   5. `sdr ClientForceRelayCluster ""` and add a good relay cluster value.
+   5. `sdr ClientMinPingsBeforePingAccurate "5"` and modify to `sdr ClientMinPingsBeforePingAccurate "10"`.
+   * Otherwise, try to modify to an even lower value.
+   6. `sdr ClientForceRelayCluster ""` and add a good relay cluster value.
    * Check the [Steam Datagram Relay List](https://github.com/SteamDatabase/SteamTracking/blob/master/Random/NetworkDatagramConfig.json) and the [Steam Datagram Relay in Matchmaking Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=924223996).
 3. Launch the game, enter in console: `exec autoexec.cfg` and restart the game.
 
