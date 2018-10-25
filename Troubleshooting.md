@@ -2,7 +2,7 @@ Did you encounter any problems? Here you will find the instructions for solving 
 
 Also, be sure it's a config related problem and isn't the user fault (ex. after changing some values).
 
-You can always search on the entire community ([Google](https://google.com/), [YouTube](https://youtube.com/), [Reddit](https://reddit.com/r/GlobalOffensive/) etc.) for your problem and in most cases, you will find the answer.
+You can always search on the entire community ([Google](https://google.com/), [YouTube](https://youtube.com/), [Reddit](https://reddit.com/) etc.) for your problem and in most cases, you will find the answer.
 
 ## Glitchy graphics, random crashes, display problems
 
