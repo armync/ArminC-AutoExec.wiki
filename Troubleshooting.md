@@ -39,7 +39,7 @@ In most cases, this is due `snd_hwcompat "0"` or its sub-modules, which enable A
 
 ## In-game HUD, Audio or Models are glitching
 
-Luckily, ArminC AutoExec comes with a special script which can fix on the run random glitch/bug. In order to fix them, when you are in a game, press the key `P` or enter in console `fixer_start'`.
+Luckily, ArminC AutoExec comes with a special script which can fix on the run random glitch/bug. In order to fix them, when you are in a game, press the key `P` or enter in console `fixer_start`.
 
 ## Misconcepted Launch Options
 
