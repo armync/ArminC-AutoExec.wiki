@@ -20,7 +20,6 @@ The game settings are a matter of preference. It depends from the actual hardwar
 #### Video
 * Gamma: 1.6
 * Multicore rendering: Enabled
-* V-Sync, AMD Freesync or nVidia G-Sync: Disabled
 
 Check out the entire [Video Settings](https://github.com/ArmynC/ArminC-AutoExec/blob/master/cfg/video_optional.txt).
 
