@@ -1,6 +1,6 @@
 ![A](https://arminc.tk/resources/a.png)
 
-### [Home](https://github.com/ArmynC/ArminC-AutoExec/wiki)
+### > **[Home](https://github.com/ArmynC/ArminC-AutoExec/wiki)**
 
 ### Articles
 
