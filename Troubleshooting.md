@@ -22,7 +22,7 @@ In some cases, this is due to `mat_queue_mode "2"` which force enable the use of
 
 In some cases, this is due to `cl_forcepreload "1"`, which force enables the map resources pre-loading.
 
-1. Enter `arminc` folder and open `misc.cfg` with a text editor.
+1. Enter `arminc` folder and open `video.cfg` with a text editor.
 2. Search for `cl_forcepreload "1"` and change the command to `cl_forcepreload "0"`.
 3. Launch the game, enter in the console: `exec autoexec.cfg` and restart the game.
 
@@ -56,9 +56,8 @@ This can be due to a lot of commands. Try to change them step by step, it's not 
    2. `rate "786432"` and modify to `rate "196608"` (or see the list to select based on the bandwidth).
    3. `net_maxroutable "1200"` and modify to `net_maxroutable "1100"` (or even lower).
    4. `mm_dedicated_search_maxping "50"` and modify to `mm_dedicated_search_maxping "25"` (to find a better server).
-   5. `sdr ClientMinPingsBeforePingAccurate "5"` and modify to `sdr ClientMinPingsBeforePingAccurate "10"`.
+   5. `sdr ClientMinPingsBeforePingAccurate "10"` and modify to `sdr ClientMinPingsBeforePingAccurate "5"`.
    * Otherwise, try to modify to an even lower value.
    6. `sdr ClientForceRelayCluster ""` and add a good relay cluster value.
    * Check the [Steam Datagram Relay List](https://github.com/SteamDatabase/SteamTracking/blob/master/Random/NetworkDatagramConfig.json) and the [Steam Datagram Relay in Matchmaking Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=924223996).
 3. Launch the game, enter in console: `exec autoexec.cfg` and restart the game.
-
