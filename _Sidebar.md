@@ -6,7 +6,6 @@
 
 * [Troubleshooting](https://github.com/ArmynC/ArminC-AutoExec/wiki/Troubleshooting)
 * [Launch Options](https://github.com/ArmynC/ArminC-AutoExec/wiki/Launch-Options)
-* [Windows OS Optimizations](https://github.com/ArmynC/ArminC-AutoExec/wiki/Windows-OS-Optimizations)
 * [Game Settings](https://github.com/ArmynC/ArminC-AutoExec/wiki/Game-Settings)
 
 ### Development Guide
