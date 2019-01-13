@@ -18,14 +18,6 @@ In some cases, this is due to `mat_queue_mode "2"` which force enable the use of
 2. Search for `mat_queue_mode "2"` and change the command to `mat_queue_mode "-1"`.
 3. Launch the game, enter in console: `exec autoexec.cfg` and restart the game.
 
-## Game crashes at map loading
-
-In some cases, this is due to `cl_forcepreload "1"`, which force enables the map resources pre-loading.
-
-1. Enter `arminc` folder and open `video.cfg` with a text editor.
-2. Search for `cl_forcepreload "1"` and change the command to `cl_forcepreload "0"`.
-3. Launch the game, enter in the console: `exec autoexec.cfg` and restart the game.
-
 ## Sound is glitchy
 
 In most cases, this is due `snd_hwcompat "0"` or its sub-modules, which enable Advanced 3D Audio Processing, run most of the sound engine in parallel and lowers the sound process time.
@@ -43,7 +35,7 @@ Luckily, ArminC AutoExec comes with a special script which can fix on the run ra
 
 ## Misconcepted Launch Options
 
-Try to remove the [Launch Options](https://github.com/ArmynC/ArminC-AutoExec/wiki/Launch-Options). Valve (employees) doesn't recommend them.
+Try to remove the [Launch Options](https://github.com/ArmynC/ArminC-AutoExec/wiki/Launch-Options). Valve (employees) don't recommend them.
 
 ## Network problems
 
