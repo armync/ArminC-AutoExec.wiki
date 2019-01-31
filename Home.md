@@ -12,7 +12,7 @@ The config is often updated with new commands (when Valve releases a new version
 
 #### History of ArminC AutoExec
 
-ArminC AutoExec evolved out from my desire to do something special, in 2015, after seeing that there isn't a good config and most of them were full of nonsense, deciding that I need to write my own one. First, I analyzed the entire community, I've documented myself (I wanted to expand my existing knowledge) and I searched for good templates. So, I started to write it. I rewrote it many times from scratch until I reached a good template and since ArminC AutoExec continued to evolve and mature. Today this config is mature, well written and optimized.
+ArminC AutoExec evolved out from my desire to do something special, in 2015, after seeing that there isn't a good config and most of them were full of nonsense, deciding that I need to write my own one. First, I analyzed the entire community, I've documented myself (I wanted to expand my existing knowledge) and I searched for good templates. So, I started to write it. I rewrote it many times from scratch until I reached a good template and since then, ArminC AutoExec continued to evolve and mature. Today this config is mature, well written and optimized.
 
 At a first look it doesn't seem like something unprecedented but, after the effort spent on this project, I can only think on the contrary.
 
