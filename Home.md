@@ -1,4 +1,4 @@
-<p align="center"><a href="https://arminc.tk"><img src="https://www.arminc.tk/resources/autoexec/arminc_autoexec_wiki.jpg" title="ArminC" alt="AutoExec"></a></p>
+<p align="center"><a href="https://arminc.tk"><img src="https://www.arminc.tk/resources/autoexec/arminc_autoexec_wiki.png" title="ArminC" alt="AutoExec"></a></p>
 
 ---
 
