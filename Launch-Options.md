@@ -2,11 +2,10 @@ Game [Launch options](https://support.steampowered.com/kb_article.php?ref=1040-J
 
 Many Console Commands can function as a launch option by adding a "+" in front of the console command, but some cannot be used in this fashion.
 
-**Recommended**: `-novid -tickrate 128 -d3d9ex`
+**Recommended**: `-novid -tickrate 128`
 
 * **-novid**: When loading the game, the intro Valve video will not play.
 * **-tickrate**: Specifies [Server-Tickrate](https://developer.valvesoftware.com/wiki/Source_Multiplayer_Networking) (only offline servers).
-* **-d3d9ex**: Enable the [DirectX 9Ex](https://docs.microsoft.com/ro-ro/windows/desktop/direct3darticles/direct3d-9ex-improvements) which is an extension of DirectX 9 that lets the Desktop Window Manager in Windows handle the rendering of windowed processes. Flip Mode Present reduces system memory usage by reducing the number of reads and writes by the Direct3D runtime for the windowed frame composition by DWM. This reduces the system power consumption and overall memory usage (by up to 40%). Via this, the tabbing will be faster.
 
 ## Common Launch Options
 
@@ -40,4 +39,4 @@ These launch options in most cases aren't useful. Try to avoid them unless there
 
 * **-high**: A high-priority thread should execute for a brief time, and only when it has time-critical work to perform.
 * **-threads**: It is better to let the engine decide how many threads it spawns.
-* **-nod3d9ex**:  <_OBSOLETE_> Disable the [DirectX 9Ex](https://docs.microsoft.com/ro-ro/windows/desktop/direct3darticles/direct3d-9ex-improvements) which is an extension of DirectX 9 that lets the Desktop Window Manager in Windows handle the rendering of windowed processes.
+* **-disable_d3d9ex**:  Disable the [DirectX 9Ex](https://docs.microsoft.com/ro-ro/windows/desktop/direct3darticles/direct3d-9ex-improvements) which is an extension of DirectX 9 that lets the Desktop Window Manager in Windows handle the rendering of windowed processes. Flip Mode Present reduces system memory usage by reducing the number of reads and writes by the Direct3D runtime for the windowed frame composition by DWM. This reduces the system power consumption and overall memory usage (by up to 40%). _An resulted effect is the faster tabbing._
