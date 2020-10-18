@@ -1,7 +1,3 @@
-<p align="center"><a href="https://arminc.tk"><img src="https://www.arminc.tk/resources/autoexec/arminc_autoexec_wiki.png" title="ArminC" alt="AutoExec"></a></p>
-
----
-
 ## What is ArminC AutoExec?
 
 This config is focused on optimal experience through gameplay. It works with every computer that can run the game by default, but at the same time it will improve the frame rate and improve the in-game advantages.
