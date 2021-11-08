@@ -1,4 +1,4 @@
-![A](https://arminc.ga/resources/a.png)
+![A](https://raw.githubusercontent.com/ArmynC/ArminC-Resources/main/resources/a_small.png)
 
 ### > **[Home](https://github.com/ArmynC/ArminC-AutoExec/wiki)**
 
