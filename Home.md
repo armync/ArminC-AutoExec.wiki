@@ -17,15 +17,15 @@ At a first look it doesn't seem like something unprecedented but, after the effo
 ArminC AutoExec is designed with the following features:
 * Optimize the network values, using all the available capacity.
 * Help the player by making available very useful scripts.
-* Documenting the user about the commands, all of them are commented.
+* Documenting the user about the commands; all of them are commented.
 * Has well-selected values, enabling every in-game advantage.
-* No misconcepted commands and values, it's professionally analyzed.
+* No misconceived commands and values; it's professionally analyzed.
 
 ## What problem does ArminC AutoExec solve?
 
-Over the entire community, there are a lot of configs pretending to solve the lag and boosting the frame rate. That's very wrong! The majority of them uses deprecated commands, blocked commands (via sv_cheats), even commands that do not exist anymore, nor existed, even worse, with randomly or misconcepted selected values in high importance commands.
+In the entire community, there are a lot of configs pretending to solve the lag and boost the frame rate. That's very wrong! The majority of them use deprecated commands, blocked commands (via sv_cheats), or even commands that do not exist anymore or have never existed. Even worse, they use randomly or misconfiguredly selected values in high-importance commands.
 
-ArminC AutoExec tries to fix all these community flaws/nonsense by making some different compared to others.
+ArminC AutoExec tries to fix all these community flaws and nonsense by making some different from others.
 
 ## What design principles underlie ArminC AutoExec?
 
@@ -35,4 +35,4 @@ ArminC AutoExec works by:
 * Using well-known sources and deep analysis, no misleading.
 * Optimized for easy editing by user preferences.
 * Optimized template, well categorized.
-* Protected against the game's automatic change, the configs are separated.
+* Protected against the game's automatic changes, the configs are separated.
