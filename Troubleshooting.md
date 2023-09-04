@@ -10,7 +10,7 @@ Try to update the graphics driver to the latest version. If it is already update
 
 ## In-game HUD, Audio or Models are glitching
 
-Luckily, ArminC AutoExec comes with a special script  that can fix random glitches and bugs during gameplay. In order to fix them, when you are in a game, press the key `F9` or enter in the console `fixer_start`.
+Luckily, ArminC AutoExec comes with a special script  that can fix random glitches and bugs during gameplay. In order to fix them, when you are in a game, press the key `F9` or enter in the console `fixer`.
 
 ## Misconfigured Launch Options
 
