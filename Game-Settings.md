@@ -4,26 +4,13 @@ The game settings are a matter of preference. It depends from the actual hardwar
 
 * Sensitivity: 1.9
 * Mouse yaw multiplier (horizontal): 0.022
-* Raw input: Enabled
-* Custom mouse acceleration: Disabled
 
 #### Windows
 * Pointer speed: 6/11
 * Enhance pointer precision: Disabled
-* DPI (cpi): 400
+* DPI (cpi): 800
 * Polling rate: 1000 (hz)
 
 ## Monitor
 
-* Resolution: 1024x768 (4:3) - Stretched (No black bars)
-
-#### Video
-* Gamma: 1.6
-* Multicore rendering: Enabled
-
-Check out the entire [Video Settings](https://github.com/ArmynC/ArminC-AutoExec/blob/master/cfg/video_optional.txt).
-
-## Audio
-
-* Advanced 3D Audio Processing (HRTF): Enabled
-* Audio output: Stereo Headphones
+* Resolution: 1920x1080 (16:9)
