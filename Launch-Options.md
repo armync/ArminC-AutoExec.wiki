@@ -2,10 +2,6 @@ Game [Launch options](https://support.steampowered.com/kb_article.php?ref=1040-J
 
 Many Console Commands can function as a launch option by adding a "+" in front of the console command, but some cannot be used in this fashion.
 
-**Recommended**: `-novid`
-
-* **-novid**: When loading the game, the intro Valve video will not play.
-
 ## Common Launch Options
 
 These launch options apply to Source engine games only. They do not apply to most third party games.
